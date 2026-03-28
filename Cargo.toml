@@ -1,0 +1,17 @@
+[package]
+name = "krustl"
+version = "0.0.1"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0"
+chrono = { version = "0.4", default-features = true }
+crossterm = "0.28"
+dirs = "6.0"
+futures-util = "0.3"
+k8s-openapi = { version = "0.24", features = ["v1_32"] }
+kube = { version = "0.98", features = ["client", "config", "rustls-tls"] }
+ratatui = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+tokio = { version = "1.44", features = ["full"] }
